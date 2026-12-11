@@ -7,6 +7,7 @@ import {
     Building2, CalendarDays, ChevronUp, FileText, House, LogOut, LucideIcon, TriangleAlert, Users
 } from "lucide-react"
 import Avatar from "@/components/doctor/Avatar"
+import BrandLogo from "@/components/common/BrandLogo"
 import { cn } from "@/lib/utils"
 import { useToday } from "@/lib/doctor"
 import { useDashboardSummary, useDoctorProfile } from "@/hooks/doctor/useDashboard"
@@ -48,9 +49,8 @@ export default function Sidebar() {
     return (
         <aside className="sticky top-0 h-screen w-45 shrink-0 py-4">
             <nav aria-label="주 메뉴" className="flex h-full flex-col gap-1.5 overflow-y-auto rounded-r16 bg-white px-3 pt-5 pb-4">
-                <Link href="/dashboard" className="px-3 pt-1 text-heading-2 tracking-[-0.5px] text-text-strong">
-                    마<span className="relative">인<span className="absolute top-px left-[3px] size-1 rounded-full bg-logo-accent" /></span>
-                    <span className="border-b-2 border-logo-accent">드브</span>릿지
+                <Link href="/dashboard" aria-label="마인드브릿지 홈" className="px-3 pt-1">
+                    <BrandLogo width={132} priority />
                 </Link>
                 <div className="h-[18px]" />
 
